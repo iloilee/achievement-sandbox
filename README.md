@@ -6,3 +6,4 @@ Sandbox repository for GitHub achievements
 - PR #3: Documentation update
 - PR #4: Documentation update
 - PR #5: Documentation update
+- PR #6: Documentation update
