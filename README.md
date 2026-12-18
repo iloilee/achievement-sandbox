@@ -3,3 +3,4 @@ Sandbox repository for GitHub achievements
 
 - PR #1: Initial documentation update
 - PR #2: Co-authored documentation update
+- PR #3: Documentation update
