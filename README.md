@@ -17,3 +17,5 @@ Sandbox repository for GitHub achievements
 - PR #14: Documentation update
 - PR #15: Documentation update
 - PR #16: Documentation update
+
+Pair programming test with @mnhixd.
