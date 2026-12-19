@@ -21,3 +21,4 @@ Sandbox repository for GitHub achievements
 Pair programming test with @mnhixd.
 
 - Pair Extraordinaire verification note
+- Co-authored test
