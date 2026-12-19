@@ -19,3 +19,5 @@ Sandbox repository for GitHub achievements
 - PR #16: Documentation update
 
 Pair programming test with @mnhixd.
+
+- Pair Extraordinaire verification note
